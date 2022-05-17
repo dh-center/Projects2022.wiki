@@ -3,5 +3,5 @@ this project is sooo cool
 
 [this is my project website](https://dh.itmo.ru/)
 
-![this is me after uploading my project to github](https://docs.google.com/document/d/1CAfHF_wc8NMLSQtnPvrt_qFkxE1U24jP/edit?usp=sharing&ouid=118265687039131855697&rtpof=true&sd=true)
+![this is me after uploading my project to github](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc1gW3eGSDhvYfZKlRzr1O5YP--SQ_DoegCpRqfD3XyBuYYVYpQrDlWmtFTglz1oUV5yQ&usqp=CAU)
 
