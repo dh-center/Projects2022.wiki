@@ -12,6 +12,7 @@ As a conclusion of the implementation of the scientific project, we can highligh
 7. A domain name was assigned to a digital exhibition with an interactive map, a web resource was published on the Internet.
 If we talk about the future of the project, then it is the first exhibition containing 281 postcard objects and a map of Petrograd. The platform and servers allow you to create even more exhibitions, add new maps, filter objects by period. Students, employees of educational institutions, cultural and art workers have a tool for creating their own digital collections of historical and cultural value. Anyone has the opportunity to explore and interact with the digital exhibition.
 
-![Untitled](https://user-images.githubusercontent.com/68746193/171433100-9ce5ecd6-a8ae-439f-acad-3298e603b233.png)
+![1](https://user-images.githubusercontent.com/68746193/171435934-42a54084-09e8-4ee1-aebc-6fa60c90a8e9.png)
+
 
 
