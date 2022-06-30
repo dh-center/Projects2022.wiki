@@ -1,4 +1,3 @@
-![fornt page](https://drive.google.com/file/d/1s7YnfaNFRtepixtQbop_lZmmf_g5SXt3/view?usp=sharing)
 
 ## Project Description
 The development of digital technologies today has a significant impact on all spheres of human life. The active introduction of digital media only contributes to the systematic informatization of all aspects of human life. This effect certainly has a beneficial effect with the correct use of technologies, due to which many processes are automated and optimized to achieve maximum results. 
